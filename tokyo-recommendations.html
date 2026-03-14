@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enzo's Tokyo Picks</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #faf9f7;
+            color: #2d2d2d;
+            line-height: 1.7;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+        }
+        
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+            padding-bottom: 40px;
+            border-bottom: 1px solid #e5e5e5;
+        }
+        
+        h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.8rem;
+            font-weight: 600;
+            color: #1a1a1a;
+            margin-bottom: 12px;
+        }
+        
+        .subtitle {
+            font-size: 1.1rem;
+            color: #666;
+            font-weight: 300;
+        }
+        
+        .place {
+            margin-bottom: 50px;
+            padding-bottom: 50px;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .place:last-of-type {
+            border-bottom: none;
+        }
+        
+        .place-image {
+            width: 100%;
+            height: 280px;
+            object-fit: cover;
+            border-radius: 12px;
+            margin-bottom: 24px;
+        }
+        
+        .place-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-start;
+            margin-bottom: 16px;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+        
+        h2 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 600;
+            color: #1a1a1a;
+        }
+        
+        .tag {
+            background: #f0f0f0;
+            color: #555;
+            padding: 6px 14px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+        
+        .description {
+            font-size: 1.05rem;
+            color: #444;
+            margin-bottom: 20px;
+        }
+        
+        .tips {
+            background: #f7f7f5;
+            padding: 20px 24px;
+            border-radius: 10px;
+            border-left: 3px solid #c9a959;
+        }
+        
+        .tips h4 {
+            font-size: 0.85rem;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            color: #888;
+            margin-bottom: 10px;
+        }
+        
+        .tips ul {
+            list-style: none;
+        }
+        
+        .tips li {
+            padding: 6px 0;
+            font-size: 0.95rem;
+            color: #555;
+        }
+        
+        .tips li::before {
+            content: "→ ";
+            color: #c9a959;
+        }
+        
+        .map-link {
+            display: inline-block;
+            margin-top: 16px;
+            color: #1a73e8;
+            text-decoration: none;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+        
+        .map-link:hover {
+            text-decoration: underline;
+        }
+        
+        .note-section {
+            background: linear-gradient(135deg, #f8f6f3 0%, #f0ebe5 100%);
+            padding: 30px;
+            border-radius: 12px;
+            margin-top: 40px;
+        }
+        
+        .note-section h3 {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.4rem;
+            margin-bottom: 16px;
+            color: #333;
+        }
+        
+        .note-section p {
+            color: #555;
+            font-size: 1rem;
+        }
+        
+        footer {
+            text-align: center;
+            margin-top: 60px;
+            padding-top: 30px;
+            border-top: 1px solid #e5e5e5;
+            color: #999;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Enzo's Tokyo Picks</h1>
+            <p class="subtitle">A local's guide to eating, drinking & vibing</p>
+        </header>
+
+        <!-- JOJOEN -->
+        <div class="place">
+            <img src="https://images.unsplash.com/photo-1504973960431-1c467e159aa4?w=800&q=80" alt="Yakiniku with city view" class="place-image">
+            <div class="place-header">
+                <h2>Jojoen — Ebisu Garden Place</h2>
+                <span class="tag">Yakiniku</span>
+            </div>
+            <p class="description">
+                Premium yakiniku on the 38th floor with panoramic Tokyo views. Their lunch set is legendary — high-quality beef at a fraction of dinner prices. One of the best view-to-price ratios in the city.
+            </p>
+            <div class="tips">
+                <h4>Pro Tips</h4>
+                <ul>
+                    <li>Lunch: 11:30 – 16:00 (last order 15:00)</li>
+                    <li>Reserve ahead and ask for a window seat</li>
+                    <li>Weekdays are usually fine for walk-ins</li>
+                    <li>The lunch set is the move — skip dinner prices</li>
+                </ul>
+            </div>
+            <a href="https://maps.app.goo.gl/jojoen-ebisu" class="map-link" target="_blank">📍 Ebisu Garden Place Tower 38F-39F</a>
+        </div>
+
+        <!-- SUSHIRO / HAMAZUSHI -->
+        <div class="place">
+            <img src="https://images.unsplash.com/photo-1579871494447-9811cf80d66c?w=800&q=80" alt="Conveyor belt sushi" class="place-image">
+            <div class="place-header">
+                <h2>Sushiro / Hamazushi</h2>
+                <span class="tag">Kaiten Sushi</span>
+            </div>
+            <p class="description">
+                The quintessential Japanese conveyor belt sushi experience. These chains are everywhere, super affordable, and surprisingly good. Order from a tablet, watch your sushi arrive on the belt, and yes — they serve beer. Peak local vibes.
+            </p>
+            <div class="tips">
+                <h4>Pro Tips</h4>
+                <ul>
+                    <li>Tables seat up to 4 people</li>
+                    <li>Avoid weekends — families pack these places</li>
+                    <li>Use the app to check wait times nearby</li>
+                    <li>They're literally everywhere, just search "Sushiro" or "Hamazushi" near you</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- MOZU -->
+        <div class="place">
+            <img src="https://images.unsplash.com/photo-1516912481808-3406841bd33c?w=800&q=80" alt="Cozy Japanese bar" class="place-image">
+            <div class="place-header">
+                <h2>Mozu</h2>
+                <span class="tag">Secret Bar</span>
+            </div>
+            <p class="description">
+                A hidden gem that only opens on Sunday nights. During the week it's a regular izakaya, but come Sunday evening, it transforms into a laid-back bar run by a bilingual friend. Foreigners and locals mix, drinks flow, and it stays open until morning. The kind of place you stumble into and never forget.
+            </p>
+            <div class="tips">
+                <h4>Pro Tips</h4>
+                <ul>
+                    <li>Sundays only, opens around 20:00</li>
+                    <li>Invite/friends-of-friends only — tell them you're Enzo's friend</li>
+                    <li>Open until morning, pace yourself</li>
+                    <li>Great for meeting people</li>
+                </ul>
+            </div>
+            <a href="https://maps.app.goo.gl/8LgydZAjv4oeeFHs8" class="map-link" target="_blank">📍 View on Google Maps</a>
+        </div>
+
+        <!-- ONSEN NOTE -->
+        <div class="note-section">
+            <h3>🧖 A Note on Onsen & Sento</h3>
+            <p>
+                Still hunting for a good onsen in Tokyo proper — most are overcrowded and overpriced. <strong>Sento</strong> (public bathhouses) are a great alternative: super cheap, authentically local, and scattered throughout the city. For a proper onsen experience, you might need to venture outside Tokyo. Will update this list when I find the one.
+            </p>
+        </div>
+
+        <footer>
+            Made with 🍜 for friends visiting Tokyo
+        </footer>
+    </div>
+</body>
+</html>
